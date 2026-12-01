@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profil Saya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1a3c6e, #3fa7d6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: #fff;
+      padding: 30px 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      text-align: center;
+      max-width: 320px;
+      animation: muncul 0.8s ease;
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-6px); }
+    .foto {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 45%;
+      border: 5px solid #3fa7d6;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 6px; color: #1a3c6e; font-size: 22px; }
+    .badge {
+      display: inline-block;
+      background: #3fa7d6;
+      color: #fff;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+    hr { border: none; border-top: 1px solid #ddd; margin: 12px 0; }
+    p { margin: 6px 0; color: #444; }
+    @keyframes muncul {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Muhammad Azzam Mubarok</h1>
+    <span class="badge">NIS/NISN:1254498/0097650939</span>
+    <hr>
+    <p><b>Jabatan:</b> JE I</p>
+    <p><b>Kelas:</b> XI TKJ 1</p>
+  </div>
+</body>
+</html>
